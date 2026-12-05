@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1500" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080808"/>
+      <stop offset=".58" stop-color="#141414"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="matrix(460 220 -282 590 1115 220)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#737373" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#111" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F7F7F7"/>
+      <stop offset=".19" stop-color="#777"/>
+      <stop offset=".47" stop-color="#D2D2D2"/>
+      <stop offset=".72" stop-color="#454545"/>
+      <stop offset="1" stop-color="#C8C8C8"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#262626"/>
+      <stop offset=".42" stop-color="#090909"/>
+      <stop offset="1" stop-color="#383838"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFF" stop-opacity=".36"/>
+      <stop offset=".48" stop-color="#FFF" stop-opacity=".025"/>
+      <stop offset="1" stop-color="#FFF" stop-opacity=".17"/>
+    </linearGradient>
+    <radialGradient id="lens">
+      <stop stop-color="#090909"/>
+      <stop offset=".48" stop-color="#555"/>
+      <stop offset=".7" stop-color="#151515"/>
+      <stop offset="1" stop-color="#AAA"/>
+    </radialGradient>
+    <filter id="shadow" x="760" y="12" width="740" height="500" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .07"/>
+      </feComponentTransfer>
+    </filter>
+    <clipPath id="screenClip">
+      <rect x="1067" y="78" width="193" height="344" rx="29"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1500" height="500" fill="url(#background)"/>
+  <rect width="1500" height="500" fill="url(#halo)"/>
+  <path d="M650 500C830 355 847 165 1040 55C1200-37 1370 34 1500 111" stroke="#FFF" stroke-opacity=".09"/>
+  <path d="M722 500C879 371 916 206 1089 104C1241 14 1382 71 1500 145" stroke="#FFF" stroke-opacity=".055"/>
+  <path d="M0 416C236 343 389 389 581 323" stroke="#FFF" stroke-opacity=".07"/>
+  <ellipse cx="1136" cy="438" rx="325" ry="40" fill="#000" fill-opacity=".72" filter="url(#shadow)"/>
+
+  <g fill="#BFBFBF" font-family="Arial, Helvetica, sans-serif">
+    <text x="114" y="137" font-size="12" letter-spacing="5" fill-opacity=".7">A GLIMPSE INTO WHAT'S NEXT</text>
+    <text x="108" y="246" font-size="82" font-weight="700" letter-spacing="-5">BEYOND</text>
+    <text x="108" y="327" font-size="82" font-weight="700" letter-spacing="-5" fill="#F4F4F4">THE FRAME</text>
+    <rect x="112" y="363" width="48" height="2" rx="1" fill="#E8E8E8"/>
+    <text x="174" y="369" font-size="12" letter-spacing="3" fill-opacity=".62">A NEW GENERATION OF POSSIBILITY</text>
+  </g>
+
+  <g transform="rotate(-13 930 251)">
+    <rect x="832" y="89" width="190" height="344" rx="37" fill="#050505" stroke="url(#metal)" stroke-width="2"/>
+    <rect x="841" y="98" width="172" height="326" rx="30" fill="#171717" stroke="#FFF" stroke-opacity=".18"/>
+    <rect x="852" y="110" width="111" height="111" rx="28" fill="#252525" stroke="#FFF" stroke-opacity=".18"/>
+    <circle cx="884" cy="143" r="21" fill="url(#lens)"/>
+    <circle cx="930" cy="143" r="21" fill="url(#lens)"/>
+    <circle cx="884" cy="188" r="21" fill="url(#lens)"/>
+    <circle cx="930" cy="188" r="21" fill="url(#lens)"/>
+    <circle cx="884" cy="143" r="6" fill="#FFF" fill-opacity=".35"/>
+    <circle cx="930" cy="143" r="6" fill="#FFF" fill-opacity=".35"/>
+    <circle cx="884" cy="188" r="6" fill="#FFF" fill-opacity=".35"/>
+    <circle cx="930" cy="188" r="6" fill="#FFF" fill-opacity=".35"/>
+    <path d="M853 250C895 216 954 224 1002 256V401H853V250Z" fill="url(#glass)"/>
+    <path d="M849 306C895 276 952 281 1007 314" stroke="#FFF" stroke-opacity=".31"/>
+    <rect x="832" y="169" width="3" height="48" rx="1.5" fill="#AAA"/>
+    <rect x="1021" y="183" width="3" height="61" rx="1.5" fill="#AAA"/>
+  </g>
+
+  <g>
+    <rect x="1057" y="68" width="213" height="370" rx="39" fill="#080808" stroke="url(#metal)" stroke-width="3"/>
+    <rect x="1067" y="78" width="193" height="344" rx="29" fill="url(#screen)"/>
+    <g clip-path="url(#screenClip)">
+      <circle cx="1186" cy="226" r="122" fill="#A4A4A4" fill-opacity=".12"/>
+      <path d="M1049 304C1097 205 1143 144 1217 163C1275 178 1302 264 1266 325C1226 394 1144 391 1087 365C1054 350 1038 329 1049 304Z" fill="url(#glass)"/>
+      <path d="M1058 319C1107 233 1160 189 1217 202C1271 215 1283 276 1247 322C1209 371 1144 367 1099 348" stroke="#FFF" stroke-opacity=".5" stroke-width="1.5"/>
+      <path d="M1065 339C1111 270 1158 235 1206 245C1244 253 1254 286 1230 315" stroke="#FFF" stroke-opacity=".27"/>
+      <path d="M1080 114H1248" stroke="#FFF" stroke-opacity=".09"/>
+      <rect width="193" height="344" fill="url(#glass)"/>
+    </g>
+    <rect x="1122" y="87" width="84" height="20" rx="10" fill="#030303"/>
+    <circle cx="1195" cy="97" r="3" fill="#363636"/>
+    <rect x="1054" y="167" width="3" height="48" rx="1.5" fill="#AAA"/>
+    <rect x="1270" y="184" width="3" height="64" rx="1.5" fill="#AAA"/>
+  </g>
+
+  <g transform="rotate(12 1374 259)">
+    <rect x="1283" y="105" width="178" height="315" rx="36" fill="#080808" stroke="url(#metal)" stroke-width="2"/>
+    <rect x="1292" y="114" width="160" height="297" rx="28" fill="#151515" stroke="#FFF" stroke-opacity=".14"/>
+    <rect x="1303" y="126" width="104" height="104" rx="27" fill="#222" stroke="#FFF" stroke-opacity=".16"/>
+    <circle cx="1336" cy="159" r="20" fill="url(#lens)"/>
+    <circle cx="1381" cy="159" r="20" fill="url(#lens)"/>
+    <circle cx="1336" cy="203" r="20" fill="url(#lens)"/>
+    <circle cx="1381" cy="203" r="20" fill="url(#lens)"/>
+    <circle cx="1336" cy="159" r="5" fill="#FFF" fill-opacity=".32"/>
+    <circle cx="1381" cy="159" r="5" fill="#FFF" fill-opacity=".32"/>
+    <circle cx="1336" cy="203" r="5" fill="#FFF" fill-opacity=".32"/>
+    <circle cx="1381" cy="203" r="5" fill="#FFF" fill-opacity=".32"/>
+    <path d="M1304 265C1340 238 1406 245 1440 270V397H1304V265Z" fill="url(#glass)"/>
+    <path d="M1302 321C1349 291 1394 293 1442 321" stroke="#FFF" stroke-opacity=".22"/>
+  </g>
+
+  <rect width="1500" height="500" filter="url(#grain)" opacity=".32"/>
+  <rect x="1" y="1" width="1498" height="498" rx="20" stroke="#FFF" stroke-opacity=".13" stroke-width="2"/>
+</svg>
